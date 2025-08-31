@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build & Run Pacman",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "main.cpp",
+        "map.cpp",
+        "ai.cpp",
+        "score.cpp",
+        "power.cpp",
+        "-o",
+        "pacman.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "detail": "Builds and runs Pacman game"
+    },
+    {
+      "label": "Run Pacman",
+      "type": "shell",
+      "command": "./pacman.exe",
+      "dependsOn": "Build & Run Pacman",
+      "group": "build",
+      "problemMatcher": [],
+      "detail": "Runs the compiled Pacman executable"
+    }
+  ]
+}
+
+// VS code will :
+// run g++ with listed files
+// build your game
+// create pacman.exe
+
+// no need to manual type g++
+// all .cpp files are compiles together 
