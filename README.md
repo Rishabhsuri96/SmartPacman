@@ -19,5 +19,5 @@ A **Data Structures & Algorithms (DSA) based Pac-Man game** implemented in **C++
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/pacman-dsa.git
-   cd pacman-dsa
+   git clone https://github.com/Rishabhsuri96/SmartPacman.git
+   cd SmartPacman
